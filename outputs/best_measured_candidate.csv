@@ -1,0 +1,2 @@
+model,height_um,base_diameter_um,tip_diameter_um,aspect_ratio,interspacing_um,needles_per_patch,fracture_force_n_per_needle,fracture_force_sd,source,single_needle_volume_cm3,array_volume_cm3,meets_threshold
+6,1133,300,31,3.8,581,121,0.135,0.015,Ando et al. (2024),2.669568357387927e-05,0.0032301777124393916,True

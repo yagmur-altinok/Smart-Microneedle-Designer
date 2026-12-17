@@ -1,0 +1,11 @@
+model,study_model_id,observed_force_N_per_needle,LOOCV_predicted_force_N_per_needle,residual_observed_minus_predicted
+Diameter only (linear),1,0.083,0.14541622328433576,-0.062416223284335756
+Diameter only (linear),2,0.136,0.1325546529217324,0.003445347078267602
+Diameter only (linear),3,0.203,0.1434459915046918,0.0595540084953082
+Diameter only (linear),5,0.253,0.16547636067662247,0.08752363932337753
+Diameter only (linear),6,0.135,0.26616087977485803,-0.13116087977485802
+Diameter + height (linear; optimizer model),1,0.083,0.05586458771339655,0.027135412286603454
+Diameter + height (linear; optimizer model),2,0.136,0.1473151125624219,-0.011315112562421903
+Diameter + height (linear; optimizer model),3,0.203,0.21245020210738308,-0.009450202107383066
+Diameter + height (linear; optimizer model),5,0.253,0.23099325161732884,0.022006748382671165
+Diameter + height (linear; optimizer model),6,0.135,0.17887536435632528,-0.043875364356325275

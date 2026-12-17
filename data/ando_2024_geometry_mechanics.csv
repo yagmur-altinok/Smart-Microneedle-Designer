@@ -1,0 +1,9 @@
+model,height_um,base_diameter_um,tip_diameter_um,aspect_ratio,interspacing_um,needles_per_patch,fracture_force_n_per_needle,fracture_force_sd,source
+1,574,139,29,4.1,575,121,0.083,0.006,Ando et al. (2024)
+2,573,179,31,3.2,578,121,0.136,0.015,Ando et al. (2024)
+3,571,216,35,2.6,573,121,0.203,0.045,Ando et al. (2024)
+4,570,310,29,1.8,574,121,,,Ando et al. (2024)
+5,851,299,32,2.8,576,121,0.253,0.011,Ando et al. (2024)
+6,1133,300,31,3.8,581,121,0.135,0.015,Ando et al. (2024)
+7,575,172,31,3.3,968,49,0.182,0.019,Ando et al. (2024)
+8,574,174,30,3.3,386,256,0.134,0.009,Ando et al. (2024)

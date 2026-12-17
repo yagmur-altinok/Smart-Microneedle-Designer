@@ -1,0 +1,2 @@
+intercept,beta_base_diameter,beta_height,training_r_squared,n_observations,note
+0.05348367598731751,0.0017155906438835545,-0.0003784934033374995,0.9860213687132736,5,Exploratory fit on a small dataset; not an independently validated predictor.

@@ -1,0 +1,12 @@
+=== Smart Microneedle Designer - Module 3 Summary ===
+Data Source: Ando et al. (2024), Pharmaceutics 16(2), 200
+Minimum Insertion Threshold: 0.058 N/needle (Park et al., 2005)
+Safety Factor Applied: 1.5x (Required Force >= 0.0870 N/needle)
+
+1) SciPy Power-Law Model: F(r, h) = a * (r^b) * (h^-c)
+   Fitted Equation: F(r, h) = 0.325173 * r^(2.0017) * h^(-1.5343)
+   Validation Metrics -> R^2 = 0.8335, RMSE = 0.02239 N
+
+2) NumPy Aspect-Ratio Polynomial (deg=2):
+   Coefficients (c2, c1, c0): -0.01866, 0.03126, 0.27350
+   Validation Metrics -> R^2 = 0.7732, RMSE = 0.02613 N

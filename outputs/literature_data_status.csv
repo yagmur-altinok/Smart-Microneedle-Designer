@@ -1,0 +1,12 @@
+study,status,use
+Ando et al. (2024),Primary mechanical regression dataset,Conical PVA; fracture force per needle; five non-missing observations from models 1-6.
+Abdelghany et al. (2019),PVA/conical supplementary comparison,"Conical PVA; 900 µm height, 300 µm base diameter; 0.264 N/needle compression endurance at 32 N array load for 30 s; not fracture force."
+Yan et al. (2021),PVA-blend supplementary comparison,Conical CMC/PVA; single-needle compression breaking-force values; blend composition differs from neat PVA.
+Rojas et al. (2022),PVA formulation background,"Silk fibroin/PVA pyramidal arrays; insertion/compression application forces, no comparable single-needle fracture value extracted."
+Jia et al. (2025),Supplementary fracture comparison,UV-curable resin conical/staggered needles; single-needle fracture forces; not PVA.
+Jin et al. (2025),Supplementary mechanical comparison,Pyramidal PVP/PVA; F6 maximum compression strength; not pooled with conical PVA.
+Yang & Hahn (2026),Supplementary fracture comparison,ETPTA nanoporous conical polymer needles; fracture force per needle; not PVA.
+Panchal et al. (2026),Supplementary fracture comparison,HA/PETOX/L-arginine dissolving needles; 3.47 N/needle; not PVA.
+Cheng et al. (2027),Supplementary mechanical comparison,Conical PVA; axial compression force at 0.3 mm displacement; not fracture force.
+Han et al. (2007),Background only,Polycarbonate microneedles; no comparable mechanical force value extracted.
+Le Thanh et al. (2014),Supplementary fracture comparison,Hollow SU-8 pyramidal/traditional needles; single-needle tip fracture values; not PVA or conical dissolving MNs.

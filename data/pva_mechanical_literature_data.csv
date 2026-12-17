@@ -1,0 +1,7 @@
+model_id,polymer,actual_height_um,actual_base_diameter_um,actual_base_radius_um,aspect_ratio_h_d,fracture_force_N,source
+Model_1,PVA,574.0,139.0,69.5,4.13,0.083,Ando_et_al_2024
+Model_7,PVA,575.0,172.0,86.0,3.34,0.182,Ando_et_al_2024
+Model_8,PVA,574.0,174.0,87.0,3.30,0.134,Ando_et_al_2024
+Model_3,PVA,571.0,216.0,108.0,2.64,0.203,Ando_et_al_2024
+Model_5,PVA,851.0,299.0,149.5,2.85,0.253,Ando_et_al_2024
+Model_6,PVA,1133.0,300.0,150.0,3.78,0.135,Ando_et_al_2024

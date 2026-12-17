@@ -1,0 +1,7 @@
+model_id,radius_um,height_um,aspect_ratio,experimental_force_N,predicted_force_N,abs_error_N,is_safe_SF1_5
+Model_1,69.5,574.0,4.13,0.0830,0.0925,0.0095,True
+Model_7,86.0,575.0,3.34,0.1820,0.1414,0.0406,True
+Model_8,87.0,574.0,3.30,0.1340,0.1450,0.0110,True
+Model_3,108.0,571.0,2.64,0.2030,0.2254,0.0224,True
+Model_5,149.5,851.0,2.85,0.2530,0.2343,0.0187,True
+Model_6,150.0,1133.0,3.78,0.1350,0.1520,0.0170,True

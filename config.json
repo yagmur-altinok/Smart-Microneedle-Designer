@@ -1,0 +1,15 @@
+{
+    "minimum_fracture_force_n_per_needle": 0.1,
+    "formulation_density_g_per_cm3": 1.25,
+    "drug_mass_fraction": 0.15,
+    "notes": [
+        "0.10 N/needle is an adjustable screening assumption, not a validated clinical standard.",
+        "1.25 g/cm3 is the selected working reference density for PVA-based calculations, based on the midpoint of the cited pure-PVA reference range; it is not a measured density of the final drug-loaded dry formulation.",
+        "The primary loading scenario uses 15% w/w lidocaine; sensitivity outputs additionally show Ando 3.75%, 7.5%, 15% and the separate Bian 35% formulation.",
+        "Bian 35% formulation is kept separate and is not assumed equivalent to Ando formulations."
+    ],
+    "pva_reference_density_range_g_per_cm3": [
+        1.19,
+        1.31
+    ]
+}
